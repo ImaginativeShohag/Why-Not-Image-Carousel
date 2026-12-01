@@ -17,6 +17,7 @@ nav:
   - 'Overview': index.md
   - 'API': api/whynotimagecarousel/
   - 'Change Log': changelog.md
+  - 'Privacy Policy': privacy-policy.md
 
 # Configuration
 theme:

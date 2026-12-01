@@ -626,6 +626,10 @@ All the images from [Unsplash](https://unsplash.com).
 
 See the change log [here](CHANGELOG.md).
 
+## Privacy Policy
+
+The library does not collect any user data. See the privacy policy [here](docs/privacy-policy.md).
+
 ## License
 
 ```
